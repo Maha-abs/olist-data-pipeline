@@ -1,0 +1,11 @@
+# Large data files - not tracked by git
+olist.sqlite
+archive.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+.venv/
+venv/
